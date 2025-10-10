@@ -39,7 +39,7 @@ let pet5 = createPet('Bella', 'cheetah', 80 );
 // Initialze array named kennel
 let kennel = [];
 // Use .push to add pet objects to array
-kennel.push('pet1');
+kennel.push(pet1);
 kennel.push(pet2);
 kennel.push(pet3);
 kennel.push(pet4);
