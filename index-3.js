@@ -43,13 +43,12 @@ kennel.push('pet1');
 kennel.push(pet2);
 kennel.push(pet3);
 kennel.push(pet4);
-kennel.push(pet5);
-console.log(kennel);
-// Use bracket notation to add remaining pet objects to array
-let pets = [];
-pets[4] = {name:'Champ', species: 'lion', happiness: 75};
-pets[5] = {name:'Champ', species: 'lion', happiness: 75};
 
+
+// Use bracket notation to add remaining pet objects to array
+kennel[4] = pet5;
+
+console.log(kennel);
 
 
 
